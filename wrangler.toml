@@ -1,3 +1,9 @@
 name = "jeffshap"
 pages_build_output_dir = "frontend/dist"
 compatibility_date = "2024-01-01"
+
+# Suggestions for /vibe-code-my-site (functions/api/vibe/submit.ts).
+# Secrets set in the Pages project, not here: TURNSTILE_SECRET, IP_SALT.
+[[kv_namespaces]]
+binding = "VIBE_SUBMISSIONS"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"

@@ -1,3 +1,4 @@
+import { resolve } from 'node:path'
 import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import { SITE } from './src/data/seo'
@@ -32,4 +33,14 @@ function escapeHtml(value: string): string {
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), seoMeta()],
+  build: {
+    rollupOptions: {
+      // Two pages: the original portfolio, and /vibe-code-my-site, which
+      // visitors reshape one daily change at a time (see VIBE.md).
+      input: {
+        main: resolve(import.meta.dirname, 'index.html'),
+        vibe: resolve(import.meta.dirname, 'vibe-code-my-site/index.html'),
+      },
+    },
+  },
 })

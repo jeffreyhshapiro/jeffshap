@@ -21,7 +21,14 @@ export function App() {
     }
   }, []);
 
-  return <Resume />;
+  return (
+    <>
+      <Resume />
+      <a className="customize" href="/vibe-code-my-site/">
+        Customize my site
+      </a>
+    </>
+  );
 }
 
 export default App;

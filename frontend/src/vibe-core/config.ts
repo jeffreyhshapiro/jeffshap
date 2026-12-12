@@ -4,7 +4,7 @@
  *
  * In dev the Cloudflare test key is used, which always passes.
  */
-const PRODUCTION_SITE_KEY = 'REPLACE_WITH_TURNSTILE_SITE_KEY';
+const PRODUCTION_SITE_KEY = '0x4AAAAAAGsjIKJkCBsKduPy';
 const TEST_SITE_KEY = '1x00000000000000000000AA';
 
 export const TURNSTILE_SITE_KEY =

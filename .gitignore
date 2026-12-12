@@ -3,3 +3,7 @@ node_modules/
 frontend/dist/
 frontend/node_modules/
 worker/node_modules/
+*.local.*
+.vibe/
+.wrangler/
+.dev.vars

@@ -1,11 +1,6 @@
 import { EDUCATION, EXPERIENCE, PROJECTS } from '../data/resume';
+import { LINKS } from '../data/links';
 import { HEADLINE, SITE } from '../data/seo';
-
-const LINKS = [
-  { label: 'jeffreyhshapiro@gmail.com', href: 'mailto:jeffreyhshapiro@gmail.com' },
-  { label: 'LinkedIn', href: 'https://linkedin.com/in/jeffreyhshapiro' },
-  { label: 'GitHub', href: 'https://github.com/jeffreyhshapiro' },
-];
 
 export function Resume() {
   return (

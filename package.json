@@ -7,6 +7,15 @@
   "scripts": {
     "dev": "npm run dev --workspace=frontend",
     "build": "npm run build --workspace=frontend",
-    "deploy": "npm run build && wrangler pages deploy"
+    "deploy": "npm run build && wrangler pages deploy",
+    "vibe:dev": "npm run build && wrangler pages dev frontend/dist",
+    "vibe:start": "node scripts/vibe/start.mjs",
+    "vibe:guard": "node scripts/vibe/guard.mjs",
+    "vibe:smoke": "node scripts/vibe/smoke.mjs",
+    "vibe:finish": "node scripts/vibe/finish.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2",
+    "wrangler": "^4.171.0"
   }
 }

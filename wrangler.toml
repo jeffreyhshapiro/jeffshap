@@ -6,4 +6,4 @@ compatibility_date = "2024-01-01"
 # Secrets set in the Pages project, not here: TURNSTILE_SECRET, IP_SALT.
 [[kv_namespaces]]
 binding = "VIBE_SUBMISSIONS"
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
+id = "5282e874e2544da6b5109a5fc1c7fe9a"

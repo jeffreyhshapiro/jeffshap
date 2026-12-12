@@ -1,5 +1,5 @@
 // Ships a /vibe-code-my-site run: records the changes, checks everything,
-// then commits, tags, pushes to main and deploys.
+// then commits, tags, pushes to master and deploys.
 //
 //   node scripts/vibe/finish.mjs --change "One line about change 1" [--change "..."] [--no-deploy] [--no-push]
 //
@@ -86,13 +86,13 @@ if (noPush) {
   process.exit(0);
 }
 
-run('git', ['push', 'origin', 'HEAD:main']);
+run('git', ['push', 'origin', 'HEAD:master']);
 run('git', ['push', 'origin', tag]);
 
 if (noDeploy) {
   console.log(`\n✓ Pushed ${tag}. Not deployed (--no-deploy).`);
 } else {
-  run('npx', ['wrangler', 'pages', 'deploy', '--branch', 'main', '--commit-dirty=true']);
+  run('npx', ['wrangler', 'pages', 'deploy', '--branch', 'master', '--commit-dirty=true']);
   console.log(`\n✓ Day ${day} is live: https://shapiro.tech/vibe-code-my-site/`);
 }
 rmSync(RUN_FILE);

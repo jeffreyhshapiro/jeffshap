@@ -1,5 +1,5 @@
 // Starts a /vibe-code-my-site run:
-//   1. Syncs to origin/main on a clean tree and records the base commit.
+//   1. Syncs to origin/master on a clean tree and records the base commit.
 //   2. Pulls pending suggestions from KV.
 //   3. Has a separate, tool-less Claude call screen them against
 //      vibe/SAFETY.md and rewrite the accepted ones as neutral briefs.
@@ -14,7 +14,7 @@
 //
 // --from-file  read suggestions from a JSON array of strings instead of KV (testing)
 // --keep       don't delete anything from KV (testing)
-// --skip-git   don't sync with origin/main or require a clean tree (testing)
+// --skip-git   don't sync with origin/master or require a clean tree (testing)
 import { spawnSync } from 'node:child_process';
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
@@ -44,11 +44,11 @@ const fromFile = option('--from-file');
 // ─── 1. Git ────────────────────────────────────────────────────
 if (!flag('--skip-git')) {
   if (git('status', '--porcelain')) fail('Working tree is not clean. Commit or stash first.');
-  git('fetch', 'origin', 'main');
+  git('fetch', 'origin', 'master');
   try {
-    git('merge', '--ff-only', 'origin/main');
+    git('merge', '--ff-only', 'origin/master');
   } catch {
-    fail('This branch has diverged from origin/main. Start from a fresh worktree off main.');
+    fail('This branch has diverged from origin/master. Start from a fresh worktree off master.');
   }
 }
 const base = git('rev-parse', 'HEAD');

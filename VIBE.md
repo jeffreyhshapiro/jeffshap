@@ -8,7 +8,7 @@ that automation. The original portfolio at `/` is never touched.
 
 1. **Start.** `npm ci && npm run vibe:start`
 
-   This syncs with `origin/main`, pulls suggestions, has a separate tool-less
+   This syncs with `origin/master`, pulls suggestions, has a separate tool-less
    screener judge them against [`vibe/SAFETY.md`](vibe/SAFETY.md), and prints
    today's **briefs**. If it says there is nothing to build, stop: no commit,
    no deploy, and say so in one line.
@@ -28,7 +28,7 @@ that automation. The original portfolio at `/` is never touched.
    `--change` per brief you built, in your own words: one short, plain,
    public sentence each, like "Section headings wobble like jelly on hover."
    This records the changes, re-checks everything, commits, tags
-   `vibe-day-N`, pushes to `main` and deploys.
+   `vibe-day-N`, pushes to `master` and deploys.
 
    If `finish` fails, fix the cause and run it again. If a brief can't be made
    to pass, revert that brief's work and ship the rest. If nothing can pass,

@@ -270,37 +270,6 @@ a:focus-visible,
   background: var(--ink-faint);
 }
 
-/* ─── Customize: the floating way into /vibe-code-my-site ───── */
-.customize {
-  position: fixed;
-  right: max(20px, env(safe-area-inset-right));
-  bottom: max(20px, env(safe-area-inset-bottom));
-  z-index: 10;
-  padding: 10px 16px;
-  border-radius: 999px;
-  background: var(--ink);
-  color: var(--paper);
-  font-family: var(--mono);
-  font-size: 0.8rem;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  text-decoration: none;
-  box-shadow: 0 6px 20px rgb(35 32 28 / 0.18);
-  transition:
-    background-color 0.15s ease,
-    transform 0.15s ease;
-}
-
-.customize:hover {
-  background: var(--accent);
-  transform: translateY(-2px);
-}
-
-.customize:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-}
-
 /* ─── Narrow: the rail collapses into the flow ───────────────── */
 @media (max-width: 720px) {
   .page {
@@ -419,9 +388,5 @@ a:focus-visible,
   .entry,
   .section {
     break-inside: avoid;
-  }
-
-  .customize {
-    display: none;
   }
 }

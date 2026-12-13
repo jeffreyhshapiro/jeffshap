@@ -1,3 +1,7 @@
-/vibe-code-my-site /vibe-code-my-site/ 301
-/vibe-code-my-site/* /vibe-code-my-site/index.html 200
+# /vibe-code-my-site is paused: send visitors to the portfolio.
+# To bring it back, restore the two rules below and drop the 302s.
+# /vibe-code-my-site /vibe-code-my-site/ 301
+# /vibe-code-my-site/* /vibe-code-my-site/index.html 200
+/vibe-code-my-site /  302
+/vibe-code-my-site/* /  302
 /* /index.html 200
